@@ -12,3 +12,5 @@ vps/restart_vps.py
 # Large local tools
 tools/arduino-cli/arduino-cli.exe
 tools/arduino-cli/arduino-cli.zip
+config.bat
+node_modules
